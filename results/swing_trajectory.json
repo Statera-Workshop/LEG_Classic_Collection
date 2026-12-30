@@ -1,0 +1,12 @@
+{
+ "algorithm": "swing_trajectory",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "vertical speed at 1 cm above the ground (m/s)",
+ "value": 0.718574053432352,
+ "reference": 1.138517896574149,
+ "better": "lower",
+ "passed": true,
+ "notes": "200 steps up and down, step height reached, zero speed at both ends; reference: half-sine foot path",
+ "runtime_s": 0.08
+}

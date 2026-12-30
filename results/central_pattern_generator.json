@@ -1,0 +1,12 @@
+{
+ "algorithm": "central_pattern_generator",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean phase error (share of a cycle)",
+ "value": 0.0005128995123133585,
+ "reference": 0.1656693797978188,
+ "better": "lower",
+ "passed": true,
+ "notes": "24 random starts with a gait change; reference: oscillators without coupling",
+ "runtime_s": 3.69
+}

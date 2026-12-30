@@ -1,0 +1,3 @@
+algorithm,package,version,quantity,largest_difference,tolerance,result
+srbd_mpc,osqp,1.1.3,foot force / body weight,2.77e-05,1e-03,agree
+whole_body_qp,osqp,1.1.3,total ground force / weight,4.92e-07,1e-03,agree

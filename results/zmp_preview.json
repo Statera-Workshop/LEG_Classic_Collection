@@ -1,0 +1,12 @@
+{
+ "algorithm": "zmp_preview",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "ZMP RMS error (m)",
+ "value": 0.011312546355631944,
+ "reference": 0.7491776418432835,
+ "better": "lower",
+ "passed": true,
+ "notes": "20 walks of 10 steps, forward and sideways; reference: the same servo without preview",
+ "runtime_s": 0.27
+}

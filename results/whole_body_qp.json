@@ -1,0 +1,12 @@
+{
+ "algorithm": "whole_body_qp",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "RMS body error (m, rad)",
+ "value": 0.0040830038281681365,
+ "reference": 1.0,
+ "better": "lower",
+ "passed": true,
+ "notes": "3 motions of 2 s (sway, squat, pitch), 10 % more trunk mass than modelled; reference: joint PD (3 of 3 lost a foot contact, counted as 1.0)",
+ "runtime_s": 9.21
+}

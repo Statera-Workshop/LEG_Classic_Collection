@@ -1,0 +1,8 @@
+algorithm,name,type,family,function,sw_nodes,origin,metric,better,value,reference,verdict,seeds_passed,runtime_s,source
+capture_point,Capture point,algorithm,gait and footstep,control.reference_tracking,E14,new,pushes recovered,higher,1,0,pass,5/5,0.08,algorithms/capture_point.py
+central_pattern_generator,Central pattern generator,algorithm,gait and footstep,control.reference_tracking,E14,new,mean phase error (share of a cycle),lower,0.0005129,0.1657,pass,5/5,3.69,algorithms/central_pattern_generator.py
+raibert_foot_placement,Raibert foot placement,algorithm,gait and footstep,control.reference_tracking,E14,new,RMS velocity error (m/s),lower,0.1758,0.7519,pass,5/5,0.06,algorithms/raibert_foot_placement.py
+srbd_mpc,Convex MPC (single rigid body),algorithm,predictive control,control.reference_tracking,E14,new,trots without a fall,higher,1,0,pass,5/5,2.53,algorithms/srbd_mpc.py
+swing_trajectory,Bezier swing trajectory,algorithm,gait and footstep,planning.path_motion_planning,E14,new,vertical speed at 1 cm above the ground (m/s),lower,0.7186,1.139,pass,5/5,0.08,algorithms/swing_trajectory.py
+whole_body_qp,Whole-body QP,algorithm,balance and whole body,control.actuator_control,E14 E13,new,"RMS body error (m, rad)",lower,0.004083,1,pass,5/5,9.21,algorithms/whole_body_qp.py
+zmp_preview,ZMP preview control,algorithm,balance and whole body,control.reference_tracking,E14,CTRL_Classic_ZMPPreview,ZMP RMS error (m),lower,0.01131,0.7492,pass,5/5,0.27,algorithms/zmp_preview.py

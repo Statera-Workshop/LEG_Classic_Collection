@@ -1,0 +1,12 @@
+{
+ "algorithm": "capture_point",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "pushes recovered",
+ "value": 1.0,
+ "reference": 0.0,
+ "better": "higher",
+ "passed": true,
+ "notes": "500 pushes of 0.1-1.0 m/s in random directions, 0.35 s per step; reference: steps below the body",
+ "runtime_s": 0.08
+}

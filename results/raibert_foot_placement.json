@@ -1,0 +1,12 @@
+{
+ "algorithm": "raibert_foot_placement",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "RMS velocity error (m/s)",
+ "value": 0.1757770398660939,
+ "reference": 0.751885986884867,
+ "better": "lower",
+ "passed": true,
+ "notes": "50 trots of 80 steps with speed changes and pushes; reference: neutral point without correction",
+ "runtime_s": 0.06
+}

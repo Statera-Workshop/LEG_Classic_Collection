@@ -1,0 +1,2 @@
+# only for library_check.py
+osqp

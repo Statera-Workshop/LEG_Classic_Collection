@@ -1,0 +1,12 @@
+{
+ "algorithm": "srbd_mpc",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "trots without a fall",
+ "value": 1.0,
+ "reference": 0.0,
+ "better": "higher",
+ "passed": true,
+ "notes": "6 simulated trots of 3.6 s with a push, velocity RMS error 0.07 m/s; reference: PD body forces shared equally by the stance feet",
+ "runtime_s": 2.53
+}
